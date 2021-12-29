@@ -17,6 +17,9 @@ Tools that may help in the building process:
 
 Web3 instance Creates > Contract instance that interacts with > Smart Contract
 
+
+
 "Call a Smart Contract Function(read data from Blockchain"
+
 `const result = await contract.methods.getData().call()
  console.log(result);`
