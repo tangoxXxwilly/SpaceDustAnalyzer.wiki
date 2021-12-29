@@ -11,3 +11,12 @@ If a web application wants to interact with a smart contract on the blockchain, 
 
 More info: https://docs.soliditylang.org/en/develop/abi-spec.html
 
+Tools that may help in the building process:
+* https://trufflesuite.com/docs/index.html
+
+
+Web3 instance Creates > Contract instance that interacts with > Smart Contract
+
+"Call a Smart Contract Function(read data from Blockchain"
+`const result = await contract.methods.getData().call()
+ console.log(result);`
